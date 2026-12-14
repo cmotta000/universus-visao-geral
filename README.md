@@ -56,10 +56,12 @@ flowchart LR
 45 pull requests integrados ao repositório institucional.
 
 ### Machine Learning
-- Regressão logística (scikit-learn) para ordenar as perguntas por aluno
+- Regressão logística (scikit-learn) para ordenar as perguntas por aluno, evoluída até a v4
+- v3: habilidade do aluno e dificuldade da pergunta (Elo), recência e tópico; ativada em produção
+- v4: conteúdo da pergunta (conceito e dificuldade estimada por IA)
 - Validação temporal em 5 cortes; AUC, Brier score e log loss
 - Modo sombra antes de ativar e retreino semanal automático
-- Na v2, com dados públicos do ASSISTments: AUC 0,7228 contra 0,6452 da regra estatística
+- Com dados públicos do ASSISTments, AUC: 0,6452 (regra estatística, v1), 0,7228 (v2) e 0,7347 (v3)
 
 ### Contêineres, rede e entrega
 - Docker Compose com a stack completa
