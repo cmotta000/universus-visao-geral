@@ -51,6 +51,25 @@ flowchart LR
 - Pull requests nunca publicam imagens.
 - Cada imagem também recebe uma tag por commit, o que permite voltar a uma versão anterior.
 
+## Minhas contribuições (Luis Miguel Motta)
+
+45 pull requests integrados ao repositório institucional.
+
+### Machine Learning
+- Regressão logística (scikit-learn) para ordenar as perguntas por aluno
+- Validação temporal em 5 cortes; AUC, Brier score e log loss
+- Modo sombra antes de ativar e retreino semanal automático
+- Na v2, com dados públicos do ASSISTments: AUC 0,7228 contra 0,6452 da regra estatística
+
+### Contêineres, rede e entrega
+- Docker Compose com a stack completa
+- Caddy com HTTPS na frente do gateway Kong
+- CI/CD no GitHub Actions, imagens no Docker Hub e deploy em VPS
+
+### Edge Functions de IA
+- Geração e classificação de questões a partir de PDF, com figuras
+- Assistente do professor, com consultas, gráficos e planilhas
+
 ## Equipe
 
 Dania Sadallah, Gabriel Teles, João César Ehrich, Luís Miguel Motta e Thiago França.
